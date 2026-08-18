@@ -1,3 +1,8 @@
 from django.shortcuts import render
+from django.http import HttpResponse
 
 # Create your views here.
+
+def v1_app1(request):
+    return HttpResponse("<h1>Vista 1 App1</h1>"
+    "<p>Todo a tu aclance</p>")
