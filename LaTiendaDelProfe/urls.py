@@ -19,4 +19,7 @@ from django.urls import path
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('app1/', include("app1.urls")),
+    path('app2/', include("app2.urls")),
 ]
+#https://github.com/SrBenx4/django-Benjam-n.git
